@@ -1,30 +1,30 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
+import EpisodeAccordion from "./components/EpisodeAccordian.vue";
+
+const episodes = [
+  {
+    id: 1,
+    title: "Episode 1: The Pilot",
+    description: "The world is introduced, and chaos begins.",
+    duration: "48m",
+  },
+  {
+    id: 2,
+    title: "Episode 2: Into the Depths",
+    description: "Our heroes dive deeper into the unknown.",
+    duration: "52m",
+  },
+  {
+    id: 3,
+    title: "Episode 3: Revelation",
+    description: "Secrets come to light, changing everything.",
+    duration: "45m",
+  },
+];
 </script>
 
 <template>
-  <div>
-    <a href="https://vite.dev" target="_blank">
-      <img src="/vite.svg" class="logo" alt="Vite logo" />
-    </a>
-    <a href="https://vuejs.org/" target="_blank">
-      <img src="./assets/vue.svg" class="logo vue" alt="Vue logo" />
-    </a>
-  </div>
-  <HelloWorld msg="Vite + Vue" />
+  <main style="max-width: 600px; margin: 2rem auto;">
+    <EpisodeAccordion :episodes="episodes" />
+  </main>
 </template>
-
-<style scoped>
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.vue:hover {
-  filter: drop-shadow(0 0 2em #42b883aa);
-}
-</style>
